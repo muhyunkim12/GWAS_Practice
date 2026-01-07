@@ -1,0 +1,6 @@
+File_Name, Gene_ID, GC_Content
+sample_2.fasta,Seq_2,50.00
+sample.fasta,Gene_A,33.33
+sample.fasta,Gene_B,56.41
+sample_3.fasta,Seq_3,60.00
+sample_1.fasta,Seq_1,33.33
